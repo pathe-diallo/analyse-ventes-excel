@@ -1,0 +1,21 @@
+date;produit;ville;quantite;prix_unitaire
+2026-12-01;Smartphone;Bruxelles;3;499
+2026-12-01;Casque audio;Bruxelles;5;79
+2026-12-02;Smartphone;Anderlecht;2;499
+2026-12-02;Tablette;Bruxelles;1;329
+2026-12-03;Casque audio;Forest;4;79
+2026-12-03;Montre connectee;Bruxelles;2;199
+2026-12-04;Smartphone;Forest;1;499
+2026-12-04;Enceinte;Anderlecht;3;129
+2026-12-05;Tablette;Anderlecht;2;329
+2026-12-05;Casque audio;Bruxelles;6;79
+2026-12-06;Montre connectee;Forest;1;199
+2026-12-06;Smartphone;Bruxelles;4;499
+2026-12-07;Enceinte;Bruxelles;2;129
+2026-12-07;Tablette;Forest;1;329
+2026-12-08;Casque audio;Anderlecht;3;79
+2026-12-08;Montre connectee;Bruxelles;3;199
+2026-12-09;Smartphone;Anderlecht;2;499
+2026-12-09;Enceinte;Forest;2;129
+2026-12-10;Tablette;Bruxelles;3;329
+2026-12-10;Casque audio;Forest;5;79
